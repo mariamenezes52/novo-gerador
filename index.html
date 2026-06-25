@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔐 Gerador de Senha Seguro | BluePass</title>
+    <!-- Ícone de segurança (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>BluePass</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#"><i class="fas fa-home"></i> Início</a></li>
+                    <li><a href="#"><i class="fas fa-info-circle"></i> Sobre</a></li>
+                    <li><a href="#"><i class="fas fa-lock"></i> Segurança</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <section class="generator-section">
+            <div class="container">
+                <div class="generator-card">
+                    <h1><i class="fas fa-key"></i> Gerador de Senha Seguro</h1>
+                    <p class="subtitle">Crie senhas fortes com um clique — padrões de segurança avançados.</p>
+
+                    <!-- Área da senha gerada -->
+                    <div class="password-display" id="passwordDisplay">
+                        <span id="generatedPassword">Clique em "Gerar"</span>
+                        <button id="copyBtn" class="copy-btn" title="Copiar senha">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <!-- Controles -->
+                    <div class="controls">
+                        <!-- Comprimento -->
+                        <div class="control-group">
+                            <label for="lengthSlider">Comprimento: <span id="lengthValue">16</span></label>
+                            <input type="range" id="lengthSlider" min="8" max="67" value="16">
+                            <div class="range-limits">
+                                <span>8</span>
+                                <span>67</span>
+                            </div>
+                        </div>
+
+                        <!-- Opções de caracteres -->
+                        <div class="options-grid">
+                            <label class="option-item">
+                                <input type="checkbox" id="uppercase" checked>
+                                <span><i class="fas fa-font"></i> ABC</span>
+                            </label>
+                            <label class="option-item">
+                                <input type="checkbox" id="lowercase" checked>
+                                <span><i class="fas fa-font"></i> abc</span>
+                            </label>
+                            <label class="option-item">
+                                <input type="checkbox" id="numbers" checked>
+                                <span><i class="fas fa-hashtag"></i> 123</span>
+                            </label>
+                            <label class="option-item">
+                                <input type="checkbox" id="symbols" checked>
+                                <span><i class="fas fa-asterisk"></i> #&amp;@</span>
+                            </label>
+                            <label class="option-item">
+                                <input type="checkbox" id="ambiguous" checked>
+                                <span><i class="fas fa-eye-slash"></i> Excluir ambíguos</span>
+                            </label>
+                        </div>
+
+                        <!-- Botão gerar -->
+                        <button id="generateBtn" class="generate-btn">
+                            <i class="fas fa-sync-alt"></i> Gerar Nova Senha
+                        </button>
+                    </div>
+
+                    <!-- Indicador de força -->
+                    <div class="strength-meter">
+                        <span>Força da senha:</span>
+                        <div class="meter-bar">
+                            <div id="strengthBar" class="meter-fill" style="width: 0%;"></div>
+                        </div>
+                        <span id="strengthLabel">—</span>
+                    </div>
+
+                    <!-- Selo de segurança -->
+                    <div class="security-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Gerado com criptografia segura (Web Crypto API)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de dicas de segurança -->
+        <section class="tips-section">
+            <div class="container">
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <i class="fas fa-shield-virus"></i>
+                        <h3>Senha única</h3>
+                        <p>Nunca reutilize senhas. Cada serviço deve ter a sua própria.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-fingerprint"></i>
+                        <h3>Comprimento importa</h3>
+                        <p>Senhas com 16+ caracteres são exponencialmente mais seguras.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-database"></i>
+                        <h3>Gerenciador de senhas</h3>
+                        <p>Use um cofre confiável para armazenar suas senhas com segurança.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 BluePass — Gerador de Senhas Seguro. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
